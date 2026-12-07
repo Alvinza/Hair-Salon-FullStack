@@ -46,7 +46,7 @@ function Home() {
         Book Appointment →
       </button>
 
-      <button className="px-9 py-4 border border-white/70 text-white font-semibold tracking-wide hover:bg-white hover:text-black transition-all duration-300 rounded-sm">
+      <button className="px-9 py-4 border border-white/70 text-white font-semibold tracking-wide hover:bg-white hover:text-gray transition-all duration-300 rounded-sm">
         Explore Services
       </button>
 
